@@ -1,6 +1,6 @@
 # millwork-mcp-lite
 
-[![CI](https://github.com/Toolibi/millwork-mcp-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/Toolibi/millwork-mcp-lite/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Toolibi/millwork-mcp-lite MCP server](https://glama.ai/mcp/servers/Toolibi/millwork-mcp-lite/badges/score.svg)](https://glama.ai/mcp/servers/Toolibi/millwork-mcp-lite)
+[![CI](https://github.com/Toolibi/millwork-mcp-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/Toolibi/millwork-mcp-lite/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Toolibi/millwork-mcp-lite MCP server](https://glama.ai/mcp/servers/Toolibi/millwork-mcp-lite/badges/score.svg)](https://glama.ai/mcp/servers/Toolibi/millwork-mcp-lite) [![M8ven Score](https://m8ven.ai/badge/mcp/toolibi/millwork-mcp-lite)](https://m8ven.ai/mcp/toolibi/millwork-mcp-lite?s=readme)
 
 **A free, open-source MCP server that gives an AI assistant basic cabinet-shop tools: schedule review, frameless cut lists and panel-saw sheet nesting.**
 
